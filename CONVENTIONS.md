@@ -78,6 +78,11 @@ recur across countries. Country slugs are the common English short name
 
 ## Licensing and attribution
 
+The brain itself is credited to **Tekdi Technologies**: its software (the
+core scripts and web surface, from Tekdi's company-brain-capture skill, MIT),
+its frameworks and skills (CC BY 4.0), and its design and curation.
+`README.md` says what each covers.
+
 Every entry carries `licence` and `attribution`.
 
 - **Content written for this brain** is `CC-BY-4.0`, attributed to its author.

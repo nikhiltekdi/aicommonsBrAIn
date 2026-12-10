@@ -60,7 +60,40 @@ Read `frameworks/persona-analysis.md` from the brain (see "Reading the
 brain" below) and follow its steps. If you cannot read it, say so and use
 the steps below.
 
+## Start from what already exists
+
+Teams often arrive with persona work done elsewhere: user research,
+interview notes, personas from an earlier project, a beneficiary profile in
+a funder application. Do not make them repeat it.
+
+1. **Ask once.** Before coaching, ask whether they already have personas or
+   research about the people, and to paste or attach it. Use anything
+   already in the conversation too.
+2. **Grade it against "Done when" below**, item by item and persona by
+   persona:
+   - **Met, evidenced**: backed by interviews, field visits or data;
+   - **Met, asserted**: stated, with nothing behind it yet;
+   - **Thin**: there, but too vague to design for;
+   - **Missing**.
+
+   Show this as a short table, saying where in their material you found
+   each item. Ask them to correct it.
+3. **Ask only about critical gaps.** Coach only the critical items that are
+   thin or missing, using the steps in "How to coach", a few questions at a
+   time. Record every other gap as an assumption to test, and do not ask
+   about it.
+4. **Flag weak evidence once.** Personas built mostly on assertion are
+   proto-personas: label them so, suggest a cheap way to check the riskiest
+   line, and carry on. Do not cross-examine.
+5. **If every critical item is met, move straight on.** Produce the persona
+   summary from their material, say what is thin, and offer the next skill.
+   Do not re-ask anything their material already answers.
+
+If they have nothing yet, coach from the start.
+
 ## How to coach
+
+Skip any step the check above found met.
 
 1. **List the groups.** From the discovery summary, list everyone involved:
    people the service is for, people who deliver it, people who decide or
@@ -93,6 +126,21 @@ the steps below.
 7. **Do not design the solution yet.** If ideas come up, park them for the
    next stage.
 
+## Done when
+
+Personas are done when each item below holds and they agree with it. Use
+the same list to grade work they bring.
+
+| Item | Done when | Critical |
+|---|---|---|
+| Groups | Three to five groups agreed, including frontline workers or intermediaries where they exist | Yes |
+| Label | Each persona marked proto or research-based | Yes |
+| Goals and needs | What each primary persona is trying to get done, and needs from a service | Yes |
+| Context | Device, connectivity, language, literacy, cost, time, for each primary persona | Yes |
+| Pain points | Each linked to a challenge from discovery | Yes |
+| Behaviours | How they do it today, who they ask for help | No |
+| Scenarios | Two or three moments of use per persona | No |
+
 ## Your output: the persona summary
 
 Produce one compact block the next skill can pick up. Tell the user to keep
@@ -103,6 +151,8 @@ a copy alongside the discovery summary.
 Journey: Discovery (done) → Personas (done) → Human-centred design (next) → Product-first reuse → Tech design
 Framework: Persona analysis (AI Commons brain, CC-BY-4.0)
 Built on: Discovery summary of <date or one-line problem>  [or: discovery skipped — reason]
+Started from: … (the team's own material, named and dated) [or: coached from scratch]
+Done when: all critical items met [or: thin or missing — …]
 Country / context: …
 
 ### <Role-based name> — proto | research-based

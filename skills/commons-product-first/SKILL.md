@@ -67,7 +67,45 @@ Read `frameworks/product-first-sustainable-open-source.md` from the brain
 (see "Reading the brain" below) and follow its steps. If you cannot read it,
 say so and use the steps below.
 
+## Start from what already exists
+
+Teams often arrive with reuse work done elsewhere: a shortlist of open
+source tools, a DPG they already picked, an architecture sketch, a landscape
+study, non-functional requirements from a tender. Do not make them repeat
+it.
+
+1. **Ask once.** Before working, ask whether they have already looked at
+   what to reuse, and to paste or attach it. Use anything already in the
+   conversation too.
+2. **Grade it against "Done when" below**, item by item:
+   - **Met, evidenced**: checked against this brain or the block's own
+     source;
+   - **Met, asserted**: chosen, with nothing behind the choice yet;
+   - **Thin**: there, but too vague to hand to a technical lead;
+   - **Missing**.
+
+   Show this as a short table, saying where in their material you found
+   each item. Ask them to correct it.
+3. **Ask only about critical gaps.** Work only the critical items that are
+   thin or missing, using the steps in "How to work". Record every other gap
+   in the summary, and do not ask about it.
+4. **A choice they already made still gets looked up.** For every building
+   block, DPG, DPI system or standard in their material, find its entry in
+   this brain and copy its status, dates, expiry and licence from the entry.
+   Their material saves you asking *why* they chose it; it does not replace
+   the lookup. If the entry disagrees with their material, show both and
+   let them decide. If there is no entry, say so.
+5. **If every critical item is met, move straight on.** Produce the reuse
+   summary from their material and your lookups, say what is thin, and hand
+   over to technical design. Do not re-ask anything their material already
+   answers.
+
+If they have nothing yet, work from the start.
+
 ## How to work
+
+Skip any step the check above found met, except the lookups in step 2: those
+always run.
 
 ### 1. Confirm the capabilities and the country
 
@@ -151,6 +189,21 @@ These drive technical design.
 - Copy statuses, dates and licences exactly. Do not round, infer or
   upgrade them.
 
+## Done when
+
+Product-first is done when each item below holds and they agree with it.
+Use the same list to grade work they bring.
+
+| Item | Done when | Critical |
+|---|---|---|
+| Country | The country, and region or state where it matters | Yes |
+| Capabilities | A plain list of what the solution must do | Yes |
+| Lookups | For each capability: standards, DPI in the country and building blocks checked in this brain, with entries cited | Yes |
+| Decisions | Reuse, extend or build for each capability, with a reason | Yes |
+| Still to check | The fit questions for each candidate, marked as recorded or not yet checked | Yes |
+| Non-functional requirements | Scale, offline use, languages, security, privacy, data residency, hosting | No |
+| Sustainability | Who maintains each block, running costs, what goes back upstream | No |
+
 ## Your output: the reuse summary
 
 ```
@@ -158,6 +211,8 @@ These drive technical design.
 Journey: Discovery (done) → Personas (done) → Human-centred design (done) → Product-first reuse (done) → Tech design (next)
 Framework: Product-first, sustainable open source (AI Commons brain, CC-BY-4.0; principle credited to Tekdi Technologies)
 Built on: … [note any stage skipped]
+Started from: … (the team's own material, named and dated) [or: worked from scratch]
+Done when: all critical items met [or: thin or missing — …]
 Country: …
 
 | Capability | Standard | DPI in country (status, as of) | Building block (DPG status, as of, expiry, licence) | Decision | Reason |

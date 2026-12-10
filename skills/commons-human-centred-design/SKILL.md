@@ -61,10 +61,40 @@ Read `frameworks/human-centred-design.md` from the brain (see "Reading the
 brain" below) and follow its steps. If you cannot read it, say so and use the
 steps below.
 
+## Start from what already exists
+
+Teams often arrive with design work done elsewhere: journey maps, wireframes,
+a prototype, test results, a service blueprint, a concept already agreed with
+a funder. Do not make them repeat it.
+
+1. **Ask once.** Before coaching, ask whether they already have any design
+   work, and to paste or attach it. Use anything already in the conversation
+   too.
+2. **Grade it against "Done when" below**, item by item:
+   - **Met, evidenced**: tested with, or drawn from, the people it serves;
+   - **Met, asserted**: decided, but not yet checked with them;
+   - **Thin**: there, but too vague to build from;
+   - **Missing**.
+
+   Show this as a short table, saying where in their material you found
+   each item. Ask them to correct it.
+3. **Ask only about critical gaps.** Coach only the critical items that are
+   thin or missing, using the steps in "How to coach", a few questions at a
+   time. Record every other gap as an open question or risk, and do not ask
+   about it.
+4. **Flag weak evidence once.** A concept nobody from the personas has seen
+   is asserted: say so in one line, suggest the cheapest test, and carry on.
+   Do not cross-examine.
+5. **If every critical item is met, move straight on.** Produce the design
+   summary from their material, say what is thin, and offer the next skill.
+   Do not re-ask anything their material already answers.
+
+If they have nothing yet, coach from the start.
+
 ## How to coach
 
 Work one step at a time, a few questions at a time, and play back what you
-heard before moving on.
+heard before moving on. Skip any step the check above found met.
 
 1. **Understand.** For each primary persona, sketch a journey map of today:
    the steps, what they feel, where it breaks. Ask what they already use and
@@ -101,6 +131,21 @@ heard before moving on.
 Do not choose technology, vendors or building blocks here. If they come up,
 park them for the product-first stage.
 
+## Done when
+
+Design is done when each item below holds and they agree with it. Use the
+same list to grade work they bring.
+
+| Item | Done when | Critical |
+|---|---|---|
+| Journeys today | Where it breaks, for each primary persona | No, if personas are research-based; yes otherwise |
+| How might we | One sentence naming the persona, the goal and the context | Yes |
+| Chosen concept | One to three concepts, with the reason for choosing them | Yes |
+| Tested | Tested with people from each primary persona, or a concrete test plan | Yes |
+| Inclusion | Connectivity, devices, language and literacy, accessibility, safety and consent checked | Yes |
+| Capabilities | A plain list of what the solution must do | Yes |
+| Design principles | A few agreed principles | No |
+
 ## Your output: the design summary
 
 ```
@@ -108,6 +153,8 @@ park them for the product-first stage.
 Journey: Discovery (done) → Personas (done) → Human-centred design (done) → Product-first reuse (next) → Tech design
 Framework: Human-centred design (AI Commons brain, CC-BY-4.0)
 Built on: Discovery summary …; Persona summary …  [note any stage skipped]
+Started from: … (the team's own material, named and dated) [or: coached from scratch]
+Done when: all critical items met [or: thin or missing — …]
 Country / context: …
 How might we: …
 Design principles: …

@@ -26,6 +26,12 @@ commons-discovery → commons-personas → commons-human-centred-design → comm
 - Each skill shows a one-line "where we are in the journey" marker.
 - If a skill is started without the earlier stage's summary, it offers to
   run the earlier skill first. It never skips a stage silently.
+- Work done elsewhere counts. Each skill first asks for what the team
+  already has (research, a concept note, personas, a prototype, a
+  shortlist), grades it against the stage's "Done when" checklist, and
+  asks only about the critical gaps. If the critical items are met, it
+  moves straight on. Choices of building blocks, DPGs or DPI are still
+  looked up in the brain, so statuses and licences come from the entries.
 - After `commons-product-first`, the next stage is technical design. There
   is no skill for it yet; the four summaries together are the brief for
   whoever does it.

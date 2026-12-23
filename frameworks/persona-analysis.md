@@ -23,7 +23,7 @@ sources:
     ref: "Lightweight persona framework written for this brain from the general, widely taught UX definition of personas"
     verified: "2026-12-02"
 first_logged: "2026-12-02"
-last_updated: "2026-12-02"
+last_updated: "2026-12-23"
 ---
 
 # Persona analysis
@@ -123,6 +123,8 @@ list of the assumptions still to test. A team member should be able to ask
 - **Stereotypes.** A persona is a pattern in evidence, not a cliché.
 - **Only the end user.** Frontline workers and intermediaries often decide
   whether a service succeeds.
+- **Forgetting accessibility.** Note any disability, low vision, hearing or
+  motor needs a group has. They change the design as much as connectivity does.
 - **Too many personas.** Ten personas means none are used.
 - **Using a real person.** Never use a real person's name, photo or
   identifiable details. Personas are composites.
